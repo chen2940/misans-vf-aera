@@ -1,0 +1,6 @@
+/dist/
+*.aerap
+*.ttf
+*.otf
+*.ttc
+__pycache__/
